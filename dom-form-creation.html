@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    <input type="button"onclick="createform()" value="create form">
+    <form id="myform">
+
+    </form>
+    <script>
+        function createform(){
+           var myform = document.getElementById('myform');
+           var firstname = document.createElement('input');
+           firstname.setAttribute('placeholder','Firstname');
+           myform.appendChild(firstname);
+           var lastname = document.createElement('input');
+           lastname.setAttribute('placeholder','lastname');
+           myform.appendChild(lastname);
+           var registration = document.createElement('input');
+           registration.setAttribute('type','submit');
+           myform.appendChild(registration);
+        }
+    </script>
+</body>
+</html>

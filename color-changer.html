@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <style>
+        .first{
+            height:200px;
+            width: 1000px;
+            border: none;
+            display: flex;
+            padding: 15px;
+            justify-content: center;
+            align-items: center;
+            margin-left:200px;
+            margin-top: 100px;
+        }
+        #first1{
+            height: 100px;
+            width: 100px;
+            background-color: yellow;
+            margin: 5px;
+            text-align: center;
+        }
+        #first2{
+            height: 100px;
+            width: 100px;
+            background-color:blue;
+            margin: 5px;
+            text-align: center;
+        }
+        #first3{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            text-align: center;
+            color: white;
+        }
+        #first4{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            text-align: center;
+        }
+        #first5{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color: orange;
+            text-align: center;
+        }
+        #first6{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color: pink;
+            text-align: center;
+        }
+        #first7{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color: purple;
+            text-align: center;
+        }
+        #first8{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            text-align: center;
+        }
+        #first9{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color:gray;
+            text-align: center;
+        }
+        #first10{
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            background-color:aqua;
+            text-align: center;
+        }
+        button{
+            margin-left:2px;
+            margin-top: 35px;
+        }
+    </style>
+</head>
+<body id="body">
+    <div class="first">
+        <div id="first1">
+            <button onclick=colorChanger()>yellow</button>
+        </div>
+        <div id="first2">
+            <button onclick=colorChanger1()>blue</button>
+        </div>
+        <div id="first3">
+            <button onclick=colorChanger2()>black</button>
+        </div>
+        <div id="first4">
+            <button onclick=colorChanger3()>red</button>
+        </div>
+        <div id="first5">
+            <button onclick=colorChanger4()>orange</button>
+        </div>
+        <div id="first6">
+            <button onclick=colorChanger5()>pink</button>
+        </div>
+        <div id="first7">
+            <button onclick=colorChanger6()>purple</button>
+        </div>
+        <div id="first8">
+            <button onclick=colorChanger7()>green</button>
+        </div>
+        <div id="first9">
+            <button onclick=colorChanger8()>gray</button>
+        </div>
+        <div id="first10">
+            <button onclick=colorChanger9()>aqua</button>
+        </div>
+    </div>
+    <script>
+        function colorChanger(){
+            document.getElementById('first1').addEventListener('click',changer())
+        }
+        function colorChanger1(){
+            document.getElementById('first2').addEventListener('click',changer1())
+        }
+        function colorChanger2(){
+            document.getElementById('first3').addEventListener('click',changer2())
+        }
+        function colorChanger3(){
+            document.getElementById('first4').addEventListener('click',changer3())
+        }
+        function colorChanger4(){
+            document.getElementById('first5').addEventListener('click',changer4())
+        }
+        function colorChanger5(){
+            document.getElementById('first6').addEventListener('click',changer5())
+        }
+        function colorChanger6(){
+            document.getElementById('first7').addEventListener('click',changer6())
+        }
+        function colorChanger7(){
+            document.getElementById('first8').addEventListener('click',changer7())
+        }
+        function colorChanger8(){
+            document.getElementById('first9').addEventListener('click',changer8())
+        }
+        function colorChanger9(){
+            document.getElementById('first10').addEventListener('click',changer9())
+        }
+
+        function changer(){
+         document.getElementById('body').style.background = 'yellow'
+        }
+        function changer1(){
+         document.getElementById('body').style.background = 'blue'
+        }
+        function changer2(){
+         document.getElementById('body').style.background = 'black'
+        }
+        function changer3(){
+         document.getElementById('body').style.background = 'red'
+        }
+        function changer4(){
+         document.getElementById('body').style.background = 'orange'
+        }
+        function changer5(){
+         document.getElementById('body').style.background = 'pink'
+        }
+        function changer6(){
+         document.getElementById('body').style.background = 'purple'
+        }
+        function changer7(){
+         document.getElementById('body').style.background = 'green'
+        }
+        function changer8(){
+         document.getElementById('body').style.background = 'gray'
+        }function changer9(){
+         document.getElementById('body').style.background = 'aqua'
+        }
+    </script>
+</body>
+</html>
