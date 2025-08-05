@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    <input type="button"onclick="createform()" value="Add Element">
+    <input type="button"onclick="removeElement()" value="remove Element">
+    <form id="myform">
+
+    </form>
+    <script>
+         var myform = document.getElementById('myform');
+        function createform(){
+           var firstname = document.createElement('input');
+           firstname.setAttribute('placeholder','Firstname');
+           myform.appendChild(firstname);
+        }
+        function removeElement(){
+            myform.removeChild(myform.firstElementChild)
+        }
+
+    </script>
+</body>
+</html>

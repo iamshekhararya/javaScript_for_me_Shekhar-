@@ -1,0 +1,16 @@
+<input type="button" id="clickme" value="Click me">
+<input type="button" value="add event" onclick=hitme()> 
+<input type="button" value="remove event" onclick=removeevent()>
+<div id="addtext"></div>
+<script>
+    function hitme(){
+    document.getElementById('clickme').addEventListener('click',clickme)
+    }
+    function clickme(){
+        document.getElementById('addtext').innerHTML = 'welcome'
+    }
+    function removeevent() {
+        document.getElementById('clickme').removeEventListener('click', clickme)
+        document.getElementById('addtext').innerHTML = ''
+    }
+</script>
